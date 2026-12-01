@@ -1,0 +1,24 @@
+https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html?utm_source=chatgpt.com
+https://www.kali.org/get-kali/?utm_source=chatgpt.com#kali-virtual-machines
+
+
+
+
+
+
+Username
+ 
+student
+ 
+Password
+ 
+student123
+ 
+IP address
+ 
+MACHINE_IP
+ 
+Connection via
+ 
+SSH
+ssh student@MACHINE_IP
